@@ -38,6 +38,7 @@ const MUSICAS=[['','Sin música'],['med/mus/cabana.mp3','Junto a la chimenea'],[
 const FERIA=[['banda','La banda en vivo',180.0952,[[0,106.6667,'la primera canción'],[117.6667,169.0952,'la segunda canción']],'Tuba, trompetas, banyo y tambora en el templete de la feria. Tocan dos canciones, descansan tantito y vuelven a empezar.']];
 const EVENTOS=[];
 const NOVEDADES=[
+{id:'2026-12-27-000',fecha:'2026-12-27',tipo:'Tablet',tit:'Ya hay tablet para grabar',txt:'Suéltala en el aire y se queda flotando, te sigue a donde vayas o voltea a verte. Tus fotos y videos quedan en la galería del juego.'},
 {id:'2026-12-27-00',fecha:'2026-12-27',tipo:'Página',tit:'Eventos y música',txt:'Ya puedes ver cuándo le toca a la banda, la cuenta regresiva de los eventos especiales y poner la música de la cabaña mientras ves la página.'},
 {id:'2026-12-27-0',fecha:'2026-12-27',tipo:'Página',tit:'La página ya tiene guía y juegos',txt:'Los monos te explican cada modo, puedes vestir al tuyo, verlo bailar los emotes del juego, girar la ruleta de papá y jugar Simón dice.'},
 {id:'2026-12-27-1',fecha:'2026-12-27',tipo:'Mascotas',tit:'Las mascotas ya traen mochila',txt:'Si traes mascota te sale una mochila en la espalda. Se trepa cuando estás quieto, abre la tapa, se mete y saca la cabeza. También saca peluches de tus premios y juega con las otras a las traes, escondidas, bote pateado y rondas.'},
