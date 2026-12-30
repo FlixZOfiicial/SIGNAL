@@ -38,6 +38,11 @@ const MUSICAS=[['','Sin música'],['med/mus/cabana.mp3','Junto a la chimenea'],[
 const FERIA=[['banda','La banda en vivo',180.0952,[[0,106.6667,'la primera canción'],[117.6667,169.0952,'la segunda canción']],'Tuba, trompetas, banyo y tambora en el templete de la feria. Tocan dos canciones, descansan tantito y vuelven a empezar.']];
 const EVENTOS=[];
 const NOVEDADES=[
+{id:'2026-12-30-1',fecha:'2026-12-30',tipo:'Próxima versión',tit:'México crece: ya hay pueblo',txt:'Monovilla, con plaza y kiosco, parroquia a la que entras, tiendita, súper, policía y casas que rentas o compras con las monedas del juego. Llegas en camión, en taxi o pides tu MonoTaxi.'},
+{id:'2026-12-30-2',fecha:'2026-12-30',tipo:'Próxima versión',tit:'393 cosméticos nuevos',txt:'Gorros de animales, cascos, pelucas, máscaras, lentes, alas, capas, mochilas, cadenas y corbatas. Ahora también te vistes la espalda y el cuello.'},
+{id:'2026-12-30-3',fecha:'2026-12-30',tipo:'Próxima versión',tit:'Terror con amigos o con bots',txt:'Son cinco monos y uno no es quien dice ser. Descúbrelo antes de que te encuentre.'},
+{id:'2026-12-30-4',fecha:'2026-12-30',tipo:'Próxima versión',tit:'La banda camina hasta la Oruga',txt:'Se bajan del templete y se van en fila, tocando, hasta subirse a los carros.'},
+{id:'2026-12-30-5',fecha:'2026-12-30',tipo:'Página',tit:'Mira cuándo hay evento',txt:'Aquí ves si hay un evento programado, si ya empezó o si terminó, y si FlixZ está jugando.'},
 {id:'2026-12-27-000',fecha:'2026-12-27',tipo:'Tablet',tit:'Ya hay tablet para grabar',txt:'Suéltala en el aire y se queda flotando, te sigue a donde vayas o voltea a verte. Tus fotos y videos quedan en la galería del juego.'},
 {id:'2026-12-27-00',fecha:'2026-12-27',tipo:'Página',tit:'Eventos y música',txt:'Ya puedes ver cuándo le toca a la banda, la cuenta regresiva de los eventos especiales y poner la música de la cabaña mientras ves la página.'},
 {id:'2026-12-27-0',fecha:'2026-12-27',tipo:'Página',tit:'La página ya tiene guía y juegos',txt:'Los monos te explican cada modo, puedes vestir al tuyo, verlo bailar los emotes del juego, girar la ruleta de papá y jugar Simón dice.'},
