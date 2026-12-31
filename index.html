@@ -13,7 +13,7 @@ img,video{max-width:100%;height:auto;display:block}button,input,textarea,select{
 .an{width:min(1240px,100% - 40px);margin-inline:auto}section{position:relative}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-#jugando{position:sticky;top:65px;z-index:29;display:flex;gap:2px 10px;align-items:center;justify-content:center;background:#1a1133;color:#fff;padding:9px 18px;font-size:16px;line-height:1.35}#jugando[hidden],#admin[hidden]{display:none}#jugando i{flex:none;width:11px;height:11px;border-radius:50%;background:#35d467;box-shadow:0 0 0 0 #35d46799;animation:late 1.8s infinite}#jugando b{color:var(--sol)}@keyframes late{70%{box-shadow:0 0 0 9px #35d46700}to{box-shadow:0 0 0 0 #35d46700}}
+#jugando{position:sticky;top:65px;z-index:29;display:flex;gap:2px 10px;align-items:center;justify-content:center;background:#1a1133;color:#fff;padding:9px 18px;font-size:16px;line-height:1.35}#jugando[hidden],#admin[hidden]{display:none}#jugando i{flex:none;width:11px;height:11px;border-radius:50%;background:#35d467;box-shadow:0 0 0 0 #35d46799;animation:late 1.8s infinite}#jugando b{color:var(--sol)}#jugando{flex-wrap:wrap}#jugando .crea{font-weight:800;font-size:13px;letter-spacing:.06em;background:var(--sol);color:#1a1133;border-radius:7px;padding:3px 9px}#recado{display:flex;gap:14px;align-items:flex-start;justify-content:center;background:var(--sol);color:#1a1133;padding:14px 18px}#recado[hidden]{display:none}#recado .rc{max-width:70ch;min-width:0}#recado small{font-size:14px;font-weight:700}#recado p{margin:2px 0 0;font-size:19px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}#recado button{flex:none;width:44px;height:44px;margin:-4px -8px 0 0;border:0;border-radius:12px;background:#1a113318;color:#1a1133;font-size:26px;line-height:1;cursor:pointer}#recado button:focus-visible{outline:3px solid #1a1133}@keyframes late{70%{box-shadow:0 0 0 9px #35d46700}to{box-shadow:0 0 0 0 #35d46700}}
 #admin{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(150px,260px) minmax(0,1fr);gap:8px 34px;align-items:center;background:#1a1133;color:#fff;border-radius:26px;padding:26px 34px;margin-bottom:26px}#admin .adf,#admin .adt{position:relative;z-index:1}#admin img{filter:saturate(1.7) brightness(1.1)}#admin .adf img{width:100%;height:auto;display:block;filter:saturate(1.6) brightness(1.08) drop-shadow(0 16px 18px #0007)}#admin h3{font-size:clamp(28px,4.2vw,46px);line-height:1.08;margin:12px 0 10px;color:var(--sol)}#admin p{font-size:17px;max-width:56ch;margin:0 0 8px}#admin .adp{color:#cfc6ea}.ade{display:inline-block;font-weight:800;padding:6px 14px;border-radius:9px;background:#fff;color:#1a1133}.cur .ade{background:#35d467}.pos .ade{background:var(--sol)}.can .ade,.can .adf{filter:grayscale(1)}.can h3{text-decoration:line-through;text-decoration-thickness:4px}.ter .adf{opacity:.55}.adc{display:flex;gap:12px;margin-top:14px}.adc[hidden]{display:none}.adc span{background:#0003;border:2px solid #ffffff2e;border-radius:12px;padding:8px 14px 9px;min-width:74px;text-align:center}.adc b{display:block;font:400 46px/.95 VT323,monospace;font-variant-numeric:tabular-nums}.adc small{font-size:14px;color:#cfc6ea}.adm{position:absolute;top:-40px;animation:cae linear infinite;pointer-events:none}@keyframes cae{to{transform:translateY(620px) rotate(540deg)}}@media(max-width:640px){#admin{grid-template-columns:1fr;padding:22px 20px}#admin .adf{width:150px}#jugando{font-size:15px}}
 </style></head><body>
 <style>
@@ -118,14 +118,14 @@ img,video{max-width:100%;height:auto;display:block}button,input,textarea,select{
 </main>
 <div id="mant" hidden role="alert"><img src="med/m-canela.webp" width="256" height="256" alt=""><h2>Mantenimiento en curso_</h2><p id="mantT">Estamos actualizando la página. Vuelve en un ratito.</p></div><div id="avisoM" hidden></div>
 <script type="application/json" id="base">null</script>
-<script src="datos.js?v=20261230170423"></script>
-<script src="sonido.js?v=20261230170423"></script>
-<script src="pagina.js?v=20261230170423"></script>
-<script src="juegos.js?v=20261230170423"></script>
-<script src="vida.js?v=20261230170423"></script>
-<script src="envivo.js?v=20261230170423"></script>
+<script src="datos.js?v=20261230230602"></script>
+<script src="sonido.js?v=20261230230602"></script>
+<script src="pagina.js?v=20261230230602"></script>
+<script src="juegos.js?v=20261230230602"></script>
+<script src="vida.js?v=20261230230602"></script>
+<script src="envivo.js?v=20261230230602"></script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script src="med/monito.js"></script>
-<script type="module" src="monitos.js?v=20261230170423"></script>
-<script type="module" src="monos.js?v=20261230170423"></script>
+<script type="module" src="monitos.js?v=20261230230602"></script>
+<script type="module" src="monos.js?v=20261230230602"></script>
 </body></html>

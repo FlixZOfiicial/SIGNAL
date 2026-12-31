@@ -38,6 +38,7 @@ const MUSICAS=[['','Sin música'],['med/mus/cabana.mp3','Junto a la chimenea'],[
 const FERIA=[['banda','La banda en vivo',180.0952,[[0,106.6667,'la primera canción'],[117.6667,169.0952,'la segunda canción']],'Tuba, trompetas, banyo y tambora en el templete de la feria. Tocan dos canciones, descansan tantito y vuelven a empezar.']];
 const EVENTOS=[];
 const NOVEDADES=[
+{id:'2026-12-30-6',fecha:'2026-12-30',tipo:'Página',tit:'FlixZ te escribe desde el juego',txt:'Sus mensajes salen hasta arriba de la página, y cuando él quiere también ves qué está haciendo en el juego.'},
 {id:'2026-12-30-1',fecha:'2026-12-30',tipo:'Próxima versión',tit:'México crece: ya hay pueblo',txt:'Monovilla, con plaza y kiosco, parroquia a la que entras, tiendita, súper, policía y casas que rentas o compras con las monedas del juego. Llegas en camión, en taxi o pides tu MonoTaxi.'},
 {id:'2026-12-30-2',fecha:'2026-12-30',tipo:'Próxima versión',tit:'393 cosméticos nuevos',txt:'Gorros de animales, cascos, pelucas, máscaras, lentes, alas, capas, mochilas, cadenas y corbatas. Ahora también te vistes la espalda y el cuello.'},
 {id:'2026-12-30-3',fecha:'2026-12-30',tipo:'Próxima versión',tit:'Terror con amigos o con bots',txt:'Son cinco monos y uno no es quien dice ser. Descúbrelo antes de que te encuentre.'},
